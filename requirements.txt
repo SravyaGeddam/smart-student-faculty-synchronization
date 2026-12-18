@@ -1,0 +1,2 @@
+# This project currently uses Python standard-library modules only.
+# Tkinter must be available in the Python installation.
